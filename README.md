@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/SGSkymen/DORI-BOT/blob/main/LICENSE)
 [![Platforms](https://img.shields.io/badge/platform-Telegram%20%7C%20iOS%20%7C%20Android%20%7C%20Windows-blue)](./docs/INSTALL.md)
-[![Status](https://img.shields.io/badge/status-production-green)]
+[![Status](https://img.shields.io/badge/status-production-green)]()
 [![Python](https://img.shields.io/badge/Python-3.8+-blue?logo=python)](https://www.python.org/)
 [![Aiogram](https://img.shields.io/badge/Aiogram-3.x-blue?logo=telegram)](https://docs.aiogram.dev/)
 [![Documentation](https://img.shields.io/badge/docs-available-brightgreen)](https://github.com/SGSkymen/DORI-BOT/blob/main/README.md)
