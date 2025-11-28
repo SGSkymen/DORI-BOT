@@ -30,7 +30,7 @@ async def start_test(callback: types.CallbackQuery, state: FSMContext):
         caption=f"📝 Переведите это слово на русский:",
         reply_markup=test_keyboard()
     )
-
+```
 
 Быстрый Старт
 Предварительные требования: Python 3.8+ - всё остальное автоматически!
