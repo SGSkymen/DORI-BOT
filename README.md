@@ -1,4 +1,4 @@
-# Dori-bot 🤖 | Telegram бот для изучения английского
+# DORI-BOT | Telegram бот для изучения английского языка
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Platforms](https://img.shields.io/badge/platform-Telegram%20%7C%20iOS%20%7C%20Android%20%7C%20Windows-blue)](./docs/INSTALL.md)
