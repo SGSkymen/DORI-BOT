@@ -1,8 +1,8 @@
 # DORI-BOT | Telegram бот для изучения английского
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/SGSkymen/DORI-BOT/blob/main/LICENSE)
+[![License: GNU GENERAL PUBLIC LICENSE](https://img.shields.io/badge/License-GNU-blue.svg)](https://github.com/SGSkymen/DORI-BOT/blob/main/LICENSE)
 [![Platforms](https://img.shields.io/badge/platform-Telegram%20%7C%20iOS%20%7C%20Android%20%7C%20Windows-blue)](./docs/INSTALL.md)
-[![Status](https://img.shields.io/badge/status-production-green)]()
+[![Status](https://img.shields.io/badge/status-production-green)]
 [![Python](https://img.shields.io/badge/Python-3.8+-blue?logo=python)](https://www.python.org/)
 [![Aiogram](https://img.shields.io/badge/Aiogram-3.x-blue?logo=telegram)](https://docs.aiogram.dev/)
 [![Documentation](https://img.shields.io/badge/docs-available-brightgreen)](https://github.com/SGSkymen/DORI-BOT/blob/main/README.md)
@@ -13,7 +13,6 @@
 **Dori-bot - это интеллектуальный Telegram-бот для изучения английского языка, который обеспечивает нативную производительность без ущерба для функциональности.** Напишите код один раз на Python, и он будет работать на всех платформах через Telegram - без веб-версий, без дополнительных установок.
 
 ## Быстрый Пример
-
 Базовый компонент Dori-bot:
 
 ```python
@@ -35,26 +34,80 @@ async def start_test(callback: types.CallbackQuery, state: FSMContext):
 Предварительные требования: Python 3.8+ - всё остальное автоматически!
 
 ```bash
-# Клонируйте репозиторий
-git clone https://SGSkymen/dori-bot.git
-cd dori-bot
+## 🚀 Быстрый старт за 5 минут
 
-# Установите зависимости
-pip install -r requirements.txt
+### 1. Скачайте и установи Python
+- Зайди на python.org
+- Скачай Python 3.8+ 
+- При установи галочку "Add Python to PATH"
 
-# Настройте бота (замените токен в bot.py)
-python bot.py 
+### 2. Скачайте файлы бота
+- Нажми Code → Download ZIP
+- Распакуй папку в любое место
+
+### 3. Запустите установку
+Открой командную строку в папке с ботом:
+```cmd
+pip install aiogram==3.3.0 Pillow```
+
+### 4. Запустите установку
+- Получи токен у @BotFather в Telegram
+- В файле dori.py найди строку:
+
+```python
+class C:
+    T=" Вставьте сюда свой API-ключ "
+    ...```
+- Замените текст на свой токен
+
+###5. Запусти бота
+```cmd
+python bot.py```
 ```
+
+## Список команд бота
+
+**Основные команды**
+- `/start` - начать работу с ботом
+- `/help` - получить справку по использованию
+- `/stats` - посмотреть свою статистику
+
+**Обучение словам**
+- `Начать тест` - начать тренировку с карточками
+- `Пропустить` - пропустить текущее слово
+- `Попробовать снова` - повторить неудачное слово
+- `Следующее слово` - перейти к следующему слову
+
+**Статистика и прогресс**
+- `Статистика` - ваши результаты и прогресс
+- `Статистика учеников` - общая статистика (для преподавателей)
+
+**Команды преподавателей**
+- `Добавить слово` - добавить новое слово в словарь
+- `Статистика учеников` - просмотр успеваемости студентов
+
+**Навигация**
+- `Назад` - вернуться назад
+- `Помощь` - показать справку
+
+---
+
+**Как работает обучение:**
+1. Нажимаешь `🎯 Начать тест`
+2. Видишь картинку с английским словом
+3. Пишешь перевод на русском
+4. Получаешь очки за правильные ответы
+5. Повышаешь уровень за изученные слова
+
 > [!TIP]
 > **Рекомендации по разработке** Для лучшего опыта разработки установите расширения Python для VSCode для подсветки синтаксиса, отладки и автодополнения.
 
 ## Быстрый Переход
 Руководство по установке
 
-- **Документация**
-- **Справочник API**
-- **Часто задаваемые вопросы**
-- **Библиотека компонентов**
+- **[Справочник API](https://core.telegram.org/bots/api)**
+- **[Библиотека компонентов](https://github.com/SGSkymen/DORI-BOT/blob/main/requirements.txt)**
+- **[Лицензия и правила использования](https://github.com/SGSkymen/DORI-BOT/blob/main/LICENSE)**
 
 ## Почему Выбрать Dori-bot?
 Dori-bot - это образовательная платформа, разработанная для решения фундаментальной проблемы изучения языков: запоминание лексики vs. вовлеченность. Бот доказал свою эффективность в реальных образовательных условиях.
