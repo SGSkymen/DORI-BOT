@@ -37,7 +37,7 @@ async def start_test(callback: types.CallbackQuery, state: FSMContext):
 
 ```bash
 # Клонируйте репозиторий
-git clone https://github.com/yourusername/dori-bot.git
+git clone https://SGSkymen/dori-bot.git
 cd dori-bot
 
 # Установите зависимости
@@ -103,8 +103,5 @@ Dori-bot создает эффективную среду для изучени�
 - **Мультиролевая система** - студенты и преподаватели
 - **Гибкая архитектура** - легко расширяемая кодовая база
 
-## Нужна Помощь?
-Создайте issue для получения поддержки.
-
 ## Лицензия
-Dori-bot доступен по лицензии GNU Лицензия.
+Dori-bot доступен по лицензии [GNU General Public License v3.0.](https://github.com/SGSkymen/DORI-BOT/blob/main/LICENSE)
